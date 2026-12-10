@@ -1,0 +1,16 @@
+{
+  "name": "codespaces-proxy",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "forwardPorts": [3128],
+  "portsAttributes": {
+    "3128": {
+      "label": "http-proxy (plaintext, private by default)",
+      "onAutoForward": "notify"
+    }
+  },
+  "containerEnv": {
+    "PROXY_HOST": "0.0.0.0",
+    "PROXY_PORT": "3128"
+  },
+  "postStartCommand": "bash scripts/start-proxy.sh"
+}
