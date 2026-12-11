@@ -1,6 +1,11 @@
 {
   "name": "codespaces-proxy",
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/sshd:1": {
+      "version": "latest"
+    }
+  },
   "forwardPorts": [3128],
   "portsAttributes": {
     "3128": {
